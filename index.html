@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Electricity Billing System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 20px;
+        }
+        .container {
+            max-width: 500px;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Electricity Billing System</h1>
+        <form id="billingForm">
+            <label for="customerName">Customer Name:</label><br>
+            <input type="text" id="customerName" required><br><br>
+
+            <label for="unitsConsumed">Units Consumed:</label><br>
+            <input type="number" id="unitsConsumed" required><br><br>
+
+            <label for="ratePerUnit">Rate Per Unit (Rs):</label><br>
+            <input type="number" id="ratePerUnit" step="0.01" required><br><br>
+
+            <label for="customerType">Customer Type:</label><br>
+            <select id="customerType" required>
+                <option value="commercial">Commercial</option>
+                <option value="residential">Residential</option>
+            </select><br><br>
+
+            <div id="extraFields"></div>
+
+            <button type="button" onclick="calculateBill()">Calculate Bill</button>
+        </form>
+
+        <h2>Bill Summary</h2>
+        <div id="billSummary">
+            <!-- Bill details will appear here -->
+        </div>
+    </div>
+
+    <script src="billing.js"></script>
+</body>
+</html>
